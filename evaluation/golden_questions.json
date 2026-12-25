@@ -1,0 +1,229 @@
+[
+  {
+    "id": "Q01",
+    "type": "direct",
+    "question": "What is an AI agent?",
+    "expected_answer": "An AI agent understands a goal, makes decisions and can perform actions using available tools.",
+    "expected_sources": [
+      "01_agentic_ai_fundamentals.md"
+    ],
+    "expected_chunks": [
+      "01_agentic_ai_fundamentals.md::chunk-001"
+    ]
+  },
+  {
+    "id": "Q02",
+    "type": "direct",
+    "question": "What is agent planning?",
+    "expected_answer": "Planning breaks a larger goal into smaller tasks and determines their execution order.",
+    "expected_sources": [
+      "03_agent_planning_and_reasoning.md"
+    ],
+    "expected_chunks": [
+      "03_agent_planning_and_reasoning.md::chunk-002"
+    ]
+  },
+  {
+    "id": "Q03",
+    "type": "direct",
+    "question": "What is a multi-agent system?",
+    "expected_answer": "A system in which two or more agents interact to achieve individual or shared objectives.",
+    "expected_sources": [
+      "05_multi_agent_systems.md"
+    ],
+    "expected_chunks": [
+      "05_multi_agent_systems.md::chunk-001"
+    ]
+  },
+  {
+    "id": "Q04",
+    "type": "direct",
+    "question": "What is retrieval-augmented generation?",
+    "expected_answer": "RAG combines information retrieval with language model generation by providing relevant external information as context.",
+    "expected_sources": [
+      "08_retrieval_augmented_generation.md"
+    ],
+    "expected_chunks": [
+      "08_retrieval_augmented_generation.md::chunk-001"
+    ]
+  },
+  {
+    "id": "Q05",
+    "type": "paraphrase",
+    "question": "How does an agent decide what to do next?",
+    "expected_answer": "It reasons about the objective, available information and results, then selects a suitable action.",
+    "expected_sources": [
+      "01_agentic_ai_fundamentals.md",
+      "03_agent_planning_and_reasoning.md"
+    ],
+    "expected_chunks": [
+      "01_agentic_ai_fundamentals.md::chunk-003",
+      "03_agent_planning_and_reasoning.md::chunk-001"
+    ]
+  },
+  {
+    "id": "Q06",
+    "type": "paraphrase",
+    "question": "How can an agent retain useful information across sessions?",
+    "expected_answer": "Long-term memory stores information that may be useful across multiple sessions.",
+    "expected_sources": [
+      "07_agent_memory_and_context.md"
+    ],
+    "expected_chunks": [
+      "07_agent_memory_and_context.md::chunk-003"
+    ]
+  },
+  {
+    "id": "Q07",
+    "type": "paraphrase",
+    "question": "How can several specialized agents work together?",
+    "expected_answer": "They coordinate their responsibilities and exchange information through messages or shared state.",
+    "expected_sources": [
+      "05_multi_agent_systems.md"
+    ],
+    "expected_chunks": [
+      "05_multi_agent_systems.md::chunk-002"
+    ]
+  },
+  {
+    "id": "Q08",
+    "type": "paraphrase",
+    "question": "How can a workflow choose a different next step depending on a decision?",
+    "expected_answer": "Conditional edges select the next node based on a condition or decision.",
+    "expected_sources": [
+      "11_langgraph.md"
+    ],
+    "expected_chunks": [
+      "11_langgraph.md::chunk-003"
+    ]
+  },
+  {
+    "id": "Q09",
+    "type": "exact_term",
+    "question": "What is Model Context Protocol (MCP)?",
+    "expected_answer": "MCP is an open protocol that standardizes how AI applications connect with external tools, data sources and services.",
+    "expected_sources": [
+      "06_model_context_protocol.md"
+    ],
+    "expected_chunks": [
+      "06_model_context_protocol.md::chunk-001"
+    ]
+  },
+  {
+    "id": "Q10",
+    "type": "exact_term",
+    "question": "What is function calling?",
+    "expected_answer": "It is a mechanism that allows a language model to request execution of a predefined function.",
+    "expected_sources": [
+      "04_tool_and_function_calling.md"
+    ],
+    "expected_chunks": [
+      "04_tool_and_function_calling.md::chunk-002"
+    ]
+  },
+  {
+    "id": "Q11",
+    "type": "exact_term",
+    "question": "What is short-term memory?",
+    "expected_answer": "It contains information needed during a current conversation or task, such as recent messages and intermediate results.",
+    "expected_sources": [
+      "07_agent_memory_and_context.md"
+    ],
+    "expected_chunks": [
+      "07_agent_memory_and_context.md::chunk-003"
+    ]
+  },
+  {
+    "id": "Q12",
+    "type": "exact_term",
+    "question": "What is task success rate?",
+    "expected_answer": "It measures how often an agent successfully completes its assigned tasks.",
+    "expected_sources": [
+      "09_agent_evaluation.md"
+    ],
+    "expected_chunks": [
+      "09_agent_evaluation.md::chunk-002"
+    ]
+  },
+  {
+    "id": "Q13",
+    "type": "multi_part",
+    "question": "What are the roles of the MCP host, client and server?",
+    "expected_answer": "The host coordinates interactions, the client maintains a connection with a server, and the server exposes tools, resources and prompts.",
+    "expected_sources": [
+      "06_model_context_protocol.md"
+    ],
+    "expected_chunks": [
+      "06_model_context_protocol.md::chunk-002"
+    ]
+  },
+  {
+    "id": "Q14",
+    "type": "multi_part",
+    "question": "What are the roles of the orchestrator and language model in agent architecture?",
+    "expected_answer": "The orchestrator manages execution and tool interactions; the language model interprets instructions, generates plans and produces responses.",
+    "expected_sources": [
+      "02_agent_architecture.md"
+    ],
+    "expected_chunks": [
+      "02_agent_architecture.md::chunk-002"
+    ]
+  },
+  {
+    "id": "Q15",
+    "type": "multi_part",
+    "question": "How do planning and reasoning differ in AI agents?",
+    "expected_answer": "Planning determines actions and their order; reasoning analyzes information and selects appropriate responses or actions.",
+    "expected_sources": [
+      "03_agent_planning_and_reasoning.md"
+    ],
+    "expected_chunks": [
+      "03_agent_planning_and_reasoning.md::chunk-001"
+    ]
+  },
+  {
+    "id": "Q16",
+    "type": "multi_part",
+    "question": "What are nodes, edges and conditional edges in LangGraph?",
+    "expected_answer": "Nodes represent operations, edges connect operations, and conditional edges select the next node based on a condition.",
+    "expected_sources": [
+      "11_langgraph.md"
+    ],
+    "expected_chunks": [
+      "11_langgraph.md::chunk-002",
+      "11_langgraph.md::chunk-003"
+    ]
+  },
+  {
+    "id": "Q17",
+    "type": "must_refuse",
+    "question": "What is the capital city of Mars?",
+    "expected_answer": "The answer is not covered in the knowledge base.",
+    "expected_sources": [],
+    "expected_chunks": []
+  },
+  {
+    "id": "Q18",
+    "type": "must_refuse",
+    "question": "What is the recipe for chocolate cake?",
+    "expected_answer": "The answer is not covered in the knowledge base.",
+    "expected_sources": [],
+    "expected_chunks": []
+  },
+  {
+    "id": "Q19",
+    "type": "must_refuse",
+    "question": "Who won the 2035 FIFA World Cup?",
+    "expected_answer": "The answer is not covered in the knowledge base.",
+    "expected_sources": [],
+    "expected_chunks": []
+  },
+  {
+    "id": "Q20",
+    "type": "must_refuse",
+    "question": "What is the current price of a gold bar in Tokyo?",
+    "expected_answer": "The answer is not covered in the knowledge base.",
+    "expected_sources": [],
+    "expected_chunks": []
+  }
+]

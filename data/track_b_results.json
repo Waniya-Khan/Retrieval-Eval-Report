@@ -1,0 +1,300 @@
+[
+    {
+        "configuration": "A: 800 characters, 150 overlap",
+        "chunk_size": 800,
+        "overlap": 150,
+        "total_chunks": 82,
+        "hits": 4,
+        "total_answerable_questions": 4,
+        "hit_rate_percent": 100.0,
+        "unsupported_best_score": 0.4810649878545737,
+        "unsupported_refusal_expected": true,
+        "questions": [
+            {
+                "question": "What are agentic AI systems?",
+                "expected_sources": [
+                    "01_agentic_ai_fundamentals.md"
+                ],
+                "hit": true,
+                "top_results": [
+                    {
+                        "source": "01_agentic_ai_fundamentals.md",
+                        "chunk_id": "01_agentic_ai_fundamentals.md::chunk-001",
+                        "score": 0.8528337743075783
+                    },
+                    {
+                        "source": "05_multi_agent_systems.md",
+                        "chunk_id": "05_multi_agent_systems.md::chunk-001",
+                        "score": 0.8162417943979644
+                    },
+                    {
+                        "source": "03_agent_planning_and_reasoning.md",
+                        "chunk_id": "03_agent_planning_and_reasoning.md::chunk-001",
+                        "score": 0.7579548941101344
+                    },
+                    {
+                        "source": "01_agentic_ai_fundamentals.md",
+                        "chunk_id": "01_agentic_ai_fundamentals.md::chunk-005",
+                        "score": 0.7485333525021395
+                    },
+                    {
+                        "source": "01_agentic_ai_fundamentals.md",
+                        "chunk_id": "01_agentic_ai_fundamentals.md::chunk-006",
+                        "score": 0.7437504894663236
+                    }
+                ]
+            },
+            {
+                "question": "How do AI agents use tools?",
+                "expected_sources": [
+                    "04_tool_and_function_calling.md"
+                ],
+                "hit": true,
+                "top_results": [
+                    {
+                        "source": "01_agentic_ai_fundamentals.md",
+                        "chunk_id": "01_agentic_ai_fundamentals.md::chunk-002",
+                        "score": 0.8114050834611687
+                    },
+                    {
+                        "source": "04_tool_and_function_calling.md",
+                        "chunk_id": "04_tool_and_function_calling.md::chunk-001",
+                        "score": 0.8081167765423726
+                    },
+                    {
+                        "source": "03_agent_planning_and_reasoning.md",
+                        "chunk_id": "03_agent_planning_and_reasoning.md::chunk-004",
+                        "score": 0.7631152697191652
+                    },
+                    {
+                        "source": "01_agentic_ai_fundamentals.md",
+                        "chunk_id": "01_agentic_ai_fundamentals.md::chunk-001",
+                        "score": 0.7597475984459535
+                    },
+                    {
+                        "source": "09_agent_evaluation.md",
+                        "chunk_id": "09_agent_evaluation.md::chunk-001",
+                        "score": 0.7532316067915247
+                    }
+                ]
+            },
+            {
+                "question": "What are the main components of an AI agent architecture?",
+                "expected_sources": [
+                    "02_agent_architecture.md"
+                ],
+                "hit": true,
+                "top_results": [
+                    {
+                        "source": "02_agent_architecture.md",
+                        "chunk_id": "02_agent_architecture.md::chunk-001",
+                        "score": 0.8985439846135183
+                    },
+                    {
+                        "source": "01_agentic_ai_fundamentals.md",
+                        "chunk_id": "01_agentic_ai_fundamentals.md::chunk-001",
+                        "score": 0.8660303165452946
+                    },
+                    {
+                        "source": "02_agent_architecture.md",
+                        "chunk_id": "02_agent_architecture.md::chunk-005",
+                        "score": 0.8238312986749088
+                    },
+                    {
+                        "source": "01_agentic_ai_fundamentals.md",
+                        "chunk_id": "01_agentic_ai_fundamentals.md::chunk-002",
+                        "score": 0.7936977972136202
+                    },
+                    {
+                        "source": "03_agent_planning_and_reasoning.md",
+                        "chunk_id": "03_agent_planning_and_reasoning.md::chunk-001",
+                        "score": 0.7845666518214032
+                    }
+                ]
+            },
+            {
+                "question": "What is the Model Context Protocol and why is it useful?",
+                "expected_sources": [
+                    "06_model_context_protocol.md"
+                ],
+                "hit": true,
+                "top_results": [
+                    {
+                        "source": "06_model_context_protocol.md",
+                        "chunk_id": "06_model_context_protocol.md::chunk-001",
+                        "score": 0.8562464628157956
+                    },
+                    {
+                        "source": "06_model_context_protocol.md",
+                        "chunk_id": "06_model_context_protocol.md::chunk-005",
+                        "score": 0.8310232437407163
+                    },
+                    {
+                        "source": "07_agent_memory_and_context.md",
+                        "chunk_id": "07_agent_memory_and_context.md::chunk-001",
+                        "score": 0.752075515479236
+                    },
+                    {
+                        "source": "06_model_context_protocol.md",
+                        "chunk_id": "06_model_context_protocol.md::chunk-006",
+                        "score": 0.7413839209674495
+                    },
+                    {
+                        "source": "07_agent_memory_and_context.md",
+                        "chunk_id": "07_agent_memory_and_context.md::chunk-002",
+                        "score": 0.7284261788132641
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "configuration": "B: 400 characters, 75 overlap",
+        "chunk_size": 400,
+        "overlap": 75,
+        "total_chunks": 156,
+        "hits": 4,
+        "total_answerable_questions": 4,
+        "hit_rate_percent": 100.0,
+        "unsupported_best_score": 0.4810649878545737,
+        "unsupported_refusal_expected": true,
+        "questions": [
+            {
+                "question": "What are agentic AI systems?",
+                "expected_sources": [
+                    "01_agentic_ai_fundamentals.md"
+                ],
+                "hit": true,
+                "top_results": [
+                    {
+                        "source": "01_agentic_ai_fundamentals.md",
+                        "chunk_id": "01_agentic_ai_fundamentals.md::chunk-001",
+                        "score": 0.8651255702782172
+                    },
+                    {
+                        "source": "05_multi_agent_systems.md",
+                        "chunk_id": "05_multi_agent_systems.md::chunk-001",
+                        "score": 0.8292477538356396
+                    },
+                    {
+                        "source": "01_agentic_ai_fundamentals.md",
+                        "chunk_id": "01_agentic_ai_fundamentals.md::chunk-009",
+                        "score": 0.7811945810386043
+                    },
+                    {
+                        "source": "01_agentic_ai_fundamentals.md",
+                        "chunk_id": "01_agentic_ai_fundamentals.md::chunk-002",
+                        "score": 0.7768965552892413
+                    },
+                    {
+                        "source": "02_agent_architecture.md",
+                        "chunk_id": "02_agent_architecture.md::chunk-010",
+                        "score": 0.7765415734617883
+                    }
+                ]
+            },
+            {
+                "question": "How do AI agents use tools?",
+                "expected_sources": [
+                    "04_tool_and_function_calling.md"
+                ],
+                "hit": true,
+                "top_results": [
+                    {
+                        "source": "04_tool_and_function_calling.md",
+                        "chunk_id": "04_tool_and_function_calling.md::chunk-001",
+                        "score": 0.827783989742494
+                    },
+                    {
+                        "source": "01_agentic_ai_fundamentals.md",
+                        "chunk_id": "01_agentic_ai_fundamentals.md::chunk-006",
+                        "score": 0.7623806882758076
+                    },
+                    {
+                        "source": "03_agent_planning_and_reasoning.md",
+                        "chunk_id": "03_agent_planning_and_reasoning.md::chunk-007",
+                        "score": 0.7604212145165019
+                    },
+                    {
+                        "source": "10_agent_security.md",
+                        "chunk_id": "10_agent_security.md::chunk-001",
+                        "score": 0.759288763800083
+                    },
+                    {
+                        "source": "01_agentic_ai_fundamentals.md",
+                        "chunk_id": "01_agentic_ai_fundamentals.md::chunk-004",
+                        "score": 0.7562472247978144
+                    }
+                ]
+            },
+            {
+                "question": "What are the main components of an AI agent architecture?",
+                "expected_sources": [
+                    "02_agent_architecture.md"
+                ],
+                "hit": true,
+                "top_results": [
+                    {
+                        "source": "02_agent_architecture.md",
+                        "chunk_id": "02_agent_architecture.md::chunk-001",
+                        "score": 0.906133893250606
+                    },
+                    {
+                        "source": "02_agent_architecture.md",
+                        "chunk_id": "02_agent_architecture.md::chunk-002",
+                        "score": 0.8848903134648477
+                    },
+                    {
+                        "source": "02_agent_architecture.md",
+                        "chunk_id": "02_agent_architecture.md::chunk-010",
+                        "score": 0.8761025549271653
+                    },
+                    {
+                        "source": "01_agentic_ai_fundamentals.md",
+                        "chunk_id": "01_agentic_ai_fundamentals.md::chunk-002",
+                        "score": 0.8337603480528668
+                    },
+                    {
+                        "source": "02_agent_architecture.md",
+                        "chunk_id": "02_agent_architecture.md::chunk-009",
+                        "score": 0.783627686427631
+                    }
+                ]
+            },
+            {
+                "question": "What is the Model Context Protocol and why is it useful?",
+                "expected_sources": [
+                    "06_model_context_protocol.md"
+                ],
+                "hit": true,
+                "top_results": [
+                    {
+                        "source": "06_model_context_protocol.md",
+                        "chunk_id": "06_model_context_protocol.md::chunk-001",
+                        "score": 0.8502767288779222
+                    },
+                    {
+                        "source": "06_model_context_protocol.md",
+                        "chunk_id": "06_model_context_protocol.md::chunk-010",
+                        "score": 0.841827434598749
+                    },
+                    {
+                        "source": "07_agent_memory_and_context.md",
+                        "chunk_id": "07_agent_memory_and_context.md::chunk-002",
+                        "score": 0.7531464157159754
+                    },
+                    {
+                        "source": "06_model_context_protocol.md",
+                        "chunk_id": "06_model_context_protocol.md::chunk-011",
+                        "score": 0.7413839209674495
+                    },
+                    {
+                        "source": "07_agent_memory_and_context.md",
+                        "chunk_id": "07_agent_memory_and_context.md::chunk-012",
+                        "score": 0.7284101310605886
+                    }
+                ]
+            }
+        ]
+    }
+]

@@ -1,0 +1,4 @@
+method,questions_evaluated,mean_recall_at_5,recall_percentage
+vector,16,0.8125,81.25
+hybrid,16,0.7812,78.12
+reranker,16,0.9062,90.62
